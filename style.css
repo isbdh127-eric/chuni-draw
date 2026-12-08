@@ -7,7 +7,7 @@
 
 .pool strong.pool-breakdown{font-size:18px;white-space:nowrap;letter-spacing:-.4px}.pool>span{white-space:nowrap}.track-card{align-self:start}.jacket-link{display:block;color:inherit;text-decoration:none;position:relative;width:180px;margin-bottom:25px;flex-shrink:0}.jacket-link .jacket-art{margin:0;width:100%}.jacket-link:after{content:'▶';position:absolute;bottom:8px;right:8px;background:#11131ddd;border:1px solid #ffffff60;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-size:14px;color:white}.jacket-link:hover .jacket-art{border-color:var(--lime)}.track-card .jacket-link{width:min(100%,150px);margin:12px 0 18px}.track-card .jacket-link .jacket-art{margin:0;width:100%}.chart-constant{font-size:14px;color:#d1cbe7;margin-top:5px}.result:not(.course-result) .track-card .chart-constant{font-size:13px}.jacket-link:focus-visible{outline:2px solid var(--lime);outline-offset:4px;border-radius:8px}@media(max-width:580px){.track-card .jacket-link{width:160px}.track-card .chart-constant{font-size:14px}}
 
-/* Four supplied frames repeat in numeric order; no bitmap edits. */
+/* Transparent character cutouts repeat in numeric order. */
 .penguin-animation{position:relative;width:340px;max-width:100%;height:260px;flex-shrink:0;overflow:hidden;border-radius:16px}
 .penguin-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;animation:penguin-frames 1.2s step-end infinite}
 .penguin-frame:first-child{opacity:1}.penguin-frame:nth-child(2){animation-delay:-.9s}.penguin-frame:nth-child(3){animation-delay:-.6s}.penguin-frame:nth-child(4){animation-delay:-.3s}

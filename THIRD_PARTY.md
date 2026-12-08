@@ -18,4 +18,4 @@ MIT 授權適用於本專案自行撰寫的程式、樣式、測試及說明；�
 
 ## 使用者提供的企鵝圖片
 
-`assets/penguin-1.png` 至 `penguin-4.png` 及 `penguin-easy.png` 為使用者提供的遊戲截圖。動畫以原圖依序切換，未修改圖檔內容。這些圖像不適用本專案程式的 MIT 授權；角色與畫面權利仍歸原權利人所有。
+`assets/penguin-1.png` 至 `penguin-4.png` 及 `penguin-easy.png` 為使用者提供的遊戲截圖。網站動畫使用這四張截圖經 AI 圖片編輯去背的 `penguin-1-cutout.png` 至 `penguin-4-cutout.png`，依序切換；原圖另行保留。這些圖像不適用本專案程式的 MIT 授權；角色與畫面權利仍歸原權利人所有。
