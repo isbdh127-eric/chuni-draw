@@ -2,7 +2,7 @@
 
 CHUNITHM 國際版歌曲與段位三首抽選器。正式專案由 **Python＋Flask 後端**讀取資料、篩選譜面及隨機抽選；HTML／CSS／JavaScript 負責畫面和操作。
 
-**課堂展示請啟動本機 Python 版。** [GitHub Pages](https://isbdh127-eric.github.io/chuni-draw/) 與 [Sites](https://chuni-draw-intl-1208.aptnook3.chatgpt.site/) 保留為純前端展示版，它們不會執行 Python，不能用來證明 Python 後端已上線。
+**[直接使用 Python＋Flask 線上版](https://chuni-draw-python.onrender.com/)**（Render 免費方案）。課堂展示可使用此網址或本機 Python 版。 [GitHub Pages](https://isbdh127-eric.github.io/chuni-draw/) 與 [Sites](https://chuni-draw-intl-1208.aptnook3.chatgpt.site/) 保留為純前端展示版，它們不會執行 Python，不能用來證明 Python 後端已上線。
 
 ## 本機啟動（Python 版）
 
@@ -129,7 +129,7 @@ docker build -t chuni-draw .
 docker run --rm -p 4173:8080 chuni-draw
 ```
 
-GitHub Pages 和目前 Sites 網址只支援這個專案的靜態展示。GitHub Actions 會先跑 Python 與 JavaScript 測試，再匯出並部署純前端展示頁；頁面會註明其版本。**這不是 Python 後端的線上部署。** 若要讓同學直接在網路使用 Python 版，仍需把 `serve.py` 部署到 Python 主機。
+GitHub Pages 和目前 Sites 網址只支援這個專案的靜態展示。GitHub Actions 會先跑 Python 與 JavaScript 測試，再匯出並部署純前端展示頁；頁面會註明其版本。**這不是 Python 後端的線上部署。** Python 版目前已在 [Render](https://chuni-draw-python.onrender.com/) 使用免費方案部署，採 Waitress 啟動 `serve.py`，會隨 `main` 分支更新自動部署。詳細設定見 [DEPLOYMENT.md](DEPLOYMENT.md)。
 
 本機匯出展示檔：`npm run demo:build`，輸出在 `build/static-demo/`。勿將 Python 原始專案根目錄直接當作靜態網站部署。
 
