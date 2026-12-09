@@ -1,13 +1,17 @@
 {
   "name": "chuni-draw",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "CHUNITHM 國際版歌曲與段位三首抽選器",
+  "description": "CHUNITHM 國際版歌曲與段位抽選器：Python Flask 後端",
   "license": "MIT",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
-    "dev": "node scripts/serve.mjs",
-    "test": "node --test tests/*.test.cjs",
-    "data:update": "node scripts/update-data.mjs"
+    "dev": "node scripts/run-python.mjs",
+    "test": "node scripts/run-python.mjs --test && node --test tests/*.test.cjs",
+    "data:update": "node scripts/update-data.mjs",
+    "demo:build": "node scripts/export-demo.mjs",
+    "demo:dev": "npm run demo:build && node scripts/serve.mjs"
   }
 }
